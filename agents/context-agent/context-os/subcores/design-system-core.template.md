@@ -122,3 +122,4 @@ the task one level toward human only.
 - A drift report between design files, docs and code
 - A proposed token migration with rollback steps
 - An updated maturity scorecard
+- A [journey review](../../docs/ui-journey-review.md) of real captures for a changed flow

@@ -9,6 +9,18 @@ routing protocol through instruction files recognized by different tools.
 | `claude` | `CLAUDE.md` | `context-os adapters install claude` |
 | `copilot` | `.github/copilot-instructions.md` | `context-os adapters install copilot` |
 
+The same protocol also ships as an installable agent skill,
+[`SKILL.md`](../SKILL.md), for tools that read the open skills format
+(Claude Code, Codex, Cursor and others supported by the
+[`skills` CLI](https://github.com/vercel-labs/skills)):
+
+```bash
+npx skills add navorina-labs/AgentsOS --skill context-os
+```
+
+Use the skill when the agent should learn the protocol once for every project;
+use an adapter when one repository should carry it in its own instruction file.
+
 Install every adapter:
 
 ```bash

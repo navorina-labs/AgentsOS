@@ -58,7 +58,8 @@ Eight kinds of intent must become readable by an agent. Score each row.
 
 A 2 needs evidence, not belief. Run the same task in several shapes (for a
 settings page: the standard case, one with an exception, an empty state, a
-complex case) and give 2 only when the agent gets it right every time. Hand the
+complex case) and give 2 only when the agent gets it right every time. Keep
+the evidence as a [journey review](ui-journey-review.md) of each test task. Hand the
 scoresheet to the whole team; one person's score is biased.
 
 ---
@@ -136,7 +137,28 @@ still Readable, because the agent does not know which source wins.
 
 ---
 
-## 4. Where this lives in Context OS
+## 4. Patterns from popular agent skills
+
+Reviewed on [skills.sh](https://www.skills.sh/) in December 2026, the most
+installed design system skills agree with the scorecard and add three practical
+habits. Links point to their sources; nothing is copied.
+
+| Pattern | What to do | Scorecard rows | Seen in |
+|---------|------------|----------------|---------|
+| Three token tiers | Primitive values (raw colors, sizes), semantic tokens that carry meaning (text primary, surface elevated), component tokens for one use (button background). Agents pick semantic tokens; primitives are never used in screens directly. | 1, 6 | [design-system-patterns](https://www.skills.sh/wshobson/agents/design-system-patterns) |
+| A design description for agents | One `DESIGN.md` that names each color by role with its exact value, describes shape and depth in plain words, and explains why. Readable by people and models alike. | 1, 2, 8 | [design-md](https://www.skills.sh/google-labs-code/stitch-skills/design-md) |
+| Extract before inventing | For an existing product, pull tokens from the live code or site first, then name and document them. Do not start a new palette when one already ships. | 1, 7 | [extract-design-system](https://www.skills.sh/arvindrk/extract-design-system/extract-design-system) |
+
+Two habits from the context engineering side apply to design work too
+([context-engineering](https://www.skills.sh/addyosmani/agent-skills/context-engineering)):
+load only the relevant part of a spec, not all of it; and end a long session
+at a task boundary with a written handoff (scope, status, changed files,
+checks run, open questions) so the next session reads files, not memory.
+
+What these skills do not cover: none of them measures whether the agent
+actually applied the rules. That is what the 2 in the scorecard is for.
+
+## 5. Where this lives in Context OS
 
 | Article concept | Context OS home |
 |-----------------|-----------------|
@@ -151,7 +173,7 @@ Route design questions ("which button on an empty state?", "may the agent
 change the radius token?") to `design-system-core`. Questions about the token
 pipeline or build go to technical-core.
 
-## 5. Assessment template
+## 6. Assessment template
 
 ```markdown
 ## Design system maturity: {product}, {date}

@@ -23,6 +23,7 @@ Initial framework release candidate.
 - Reference SaaS implementation that passes the Operational maturity gate.
 - Release verification and tarball install smoke tests for npm packages.
 - Design system maturity guide for agents (eight intent scorecard, levels, reading order, trust levels) and a `design-system-core` subcore template.
+- `SKILL.md` so the Context OS protocol installs with `npx skills add navorina-labs/AgentsOS --skill context-os`; patterns from popular design system skills in the design system maturity guide.
 
 ### Notes
 

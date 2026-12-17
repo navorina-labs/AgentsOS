@@ -32,6 +32,12 @@ npx context-os doctor
 
 ## Quick start
 
+Install the routing protocol as an agent skill (works with any tool supported by the `skills` CLI):
+
+```bash
+npx skills add navorina-labs/AgentsOS --skill context-os
+```
+
 ```bash
 npx context-os init --name myapp --profile minimal
 npx context-os doctor

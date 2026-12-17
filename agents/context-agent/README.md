@@ -12,7 +12,7 @@ The framework currently ships as a Node.js CLI plus schemas, templates, eval too
 
 **Research closed?** See [research/SYNTHESIS.md](research/SYNTHESIS.md) — final conclusions and production decision matrix.
 
-**Framework docs:** See [packages/README.md](packages/README.md), [docs/framework-contracts.md](docs/framework-contracts.md), [docs/cli-api.md](docs/cli-api.md), [docs/maturity-model.md](docs/maturity-model.md), [docs/context-budget.md](docs/context-budget.md), [docs/routing-quality.md](docs/routing-quality.md), [docs/core-lifecycle.md](docs/core-lifecycle.md), [docs/audit-report.md](docs/audit-report.md), and [docs/agent-adapters.md](docs/agent-adapters.md).
+**Framework docs:** See [packages/README.md](packages/README.md), [docs/framework-contracts.md](docs/framework-contracts.md), [docs/cli-api.md](docs/cli-api.md), [docs/maturity-model.md](docs/maturity-model.md), [docs/design-system-maturity.md](docs/design-system-maturity.md), [docs/context-budget.md](docs/context-budget.md), [docs/routing-quality.md](docs/routing-quality.md), [docs/core-lifecycle.md](docs/core-lifecycle.md), [docs/audit-report.md](docs/audit-report.md), and [docs/agent-adapters.md](docs/agent-adapters.md).
 
 **Maintainers:** See [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md), [SECURITY.md](SECURITY.md), and the package release contract in [docs/releasing.md](docs/releasing.md).
 

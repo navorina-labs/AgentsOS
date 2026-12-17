@@ -9,7 +9,7 @@ Reference implementation of AI Context OS as **documentation artifacts** — not
 | Directory | Purpose |
 |-----------|---------|
 | [cores/](cores/) | Primary core templates (Business, Product, Technical, Operational) |
-| [subcores/](subcores/) | Refined subcore templates |
+| [subcores/](subcores/) | Refined subcore templates, including [design-system-core](subcores/design-system-core.template.md) |
 | [router/](router/) | Routing rules and examples |
 | [audit/](audit/) | Project mapping, cleanup, risk templates |
 | [evaluations/](evaluations/) | Phase 2 results, per-project reports, private applied instances |

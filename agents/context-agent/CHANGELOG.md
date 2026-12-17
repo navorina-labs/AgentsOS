@@ -22,6 +22,7 @@ Initial framework release candidate.
 - Agent adapter installers for `AGENTS.md`, `CLAUDE.md`, and GitHub Copilot instructions.
 - Reference SaaS implementation that passes the Operational maturity gate.
 - Release verification and tarball install smoke tests for npm packages.
+- Design system maturity guide for agents (eight intent scorecard, levels, reading order, trust levels) and a `design-system-core` subcore template.
 
 ### Notes
 

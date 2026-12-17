@@ -58,7 +58,8 @@ Eight kinds of intent must become readable by an agent. Score each row.
 
 A 2 needs evidence, not belief. Run the same task in several shapes (for a
 settings page: the standard case, one with an exception, an empty state, a
-complex case) and give 2 only when the agent gets it right every time. Hand the
+complex case) and give 2 only when the agent gets it right every time. Keep
+the evidence as a [journey review](ui-journey-review.md) of each test task. Hand the
 scoresheet to the whole team; one person's score is biased.
 
 ---

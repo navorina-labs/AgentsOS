@@ -6,19 +6,6 @@ step. It is a companion to the [Context OS maturity model](maturity-model.md):
 that model measures whether context is routable and verified, this one measures
 whether the design system inside that context is something an agent can follow.
 
-Source: Romina Kavcic, "Agentic Design System Maturity Framework", The Design
-System Guide, 14 December 2026,
-<https://learn.thedesignsystem.guide/p/agentic-design-system-maturity-framework>.
-The summary below is written in our own words. The scorecard, reading order,
-trust levels and history files come from the article. The level names and the
-mapping to Context OS cores are ours.
-
-What the source does not give: it has no numbered levels with formal gates. It
-scores eight rows from 0 to 2 and reads the total in three bands. The five
-levels below are our interpretation of those bands plus the article's later
-steps (trust levels, history files, cost ledger). Some tables in the article are
-images; they were read and paraphrased, not copied.
-
 ---
 
 ## The idea in one paragraph
@@ -29,8 +16,8 @@ that place. Rules decide whether a change merges and fixes itself or waits for
 a human. Generating components is cheap now; the hard part is writing down what
 is right for the product so an agent can find it and apply it.
 
-A quick smoke test from the article: ask an agent to build a settings page with
-nothing but the design system as input. Would you trust the result? Would you
+A quick smoke test: ask an agent to build a settings page with nothing but
+the design system as input. Would you trust the result? Would you
 let it merge while you are away?
 
 ---
@@ -137,30 +124,23 @@ still Readable, because the agent does not know which source wins.
 
 ---
 
-## 4. Patterns from popular agent skills
+## 4. Habits that raise the score
 
-Reviewed on [skills.sh](https://www.skills.sh/) in December 2026, the most
-installed design system skills agree with the scorecard and add three practical
-habits. Links point to their sources; nothing is copied.
+Four habits that move rows to 2 faster:
 
-| Pattern | What to do | Scorecard rows | Seen in |
-|---------|------------|----------------|---------|
-| Three token tiers | Primitive values (raw colors, sizes), semantic tokens that carry meaning (text primary, surface elevated), component tokens for one use (button background). Agents pick semantic tokens; primitives are never used in screens directly. | 1, 6 | [design-system-patterns](https://www.skills.sh/wshobson/agents/design-system-patterns) |
-| A design description for agents | One `DESIGN.md` that names each color by role with its exact value, describes shape and depth in plain words, and explains why. Readable by people and models alike. | 1, 2, 8 | [design-md](https://www.skills.sh/google-labs-code/stitch-skills/design-md) |
-| Extract before inventing | For an existing product, pull tokens from the live code or site first, then name and document them. Do not start a new palette when one already ships. | 1, 7 | [extract-design-system](https://www.skills.sh/arvindrk/extract-design-system/extract-design-system) |
+| Habit | What to do | Rows |
+|-------|------------|------|
+| Three token tiers | Primitive values (raw colors, sizes), semantic tokens that carry meaning (text primary, surface elevated), component tokens for one use (button background). Screens use semantic tokens; primitives never appear in a screen directly. | 1, 6 |
+| One design description for agents | A `DESIGN.md` that names each color by role with its exact value, describes shape and depth in plain words, and gives the reason behind each choice. People and models read the same file. | 1, 2, 8 |
+| Extract before inventing | For a product that already ships, pull tokens from the live code first, then name and document them. Never start a new palette when one exists. | 1, 7 |
+| Load a slice, hand off at a boundary | Load only the part of the spec the task needs. End a long session at a task boundary with a written handoff (scope, status, changed files, checks run, open questions) so the next session reads files, not memory. | 2, 8 |
 
-Two habits from the context engineering side apply to design work too
-([context-engineering](https://www.skills.sh/addyosmani/agent-skills/context-engineering)):
-load only the relevant part of a spec, not all of it; and end a long session
-at a task boundary with a written handoff (scope, status, changed files,
-checks run, open questions) so the next session reads files, not memory.
-
-What these skills do not cover: none of them measures whether the agent
-actually applied the rules. That is what the 2 in the scorecard is for.
+None of these proves the agent applied the rules. Only the test behind a 2
+does that.
 
 ## 5. Where this lives in Context OS
 
-| Article concept | Context OS home |
+| Concept | Context OS home |
 |-----------------|-----------------|
 | Eight intents, reading order, authority rule | [`design-system-core`](../context-os/subcores/design-system-core.template.md) subcore under product-core |
 | Tokens and component code locations | technical-core sources table |

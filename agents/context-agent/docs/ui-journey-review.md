@@ -30,7 +30,8 @@ and commands, read the skill's own `references/` after install.
 | Hard for an agent to update | Journey JSON is data; the agent regenerates the canvas |
 | One theme, one viewport | Light and dark pair for every screen, wide and narrow checks |
 
-A board is still fine for planning a flow that does not exist yet. Once code
+A board is still fine for planning a flow that does not exist yet, after
+[UI research](ui-research.md) has settled the pattern. Once code
 exists, the review is the canvas built from it.
 
 ## When to use it

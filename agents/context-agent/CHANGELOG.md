@@ -25,6 +25,7 @@ Initial framework release candidate.
 - Design system maturity guide for agents (eight intent scorecard, levels, reading order, trust levels) and a `design-system-core` subcore template.
 - `SKILL.md` so the Context OS protocol installs with `npx skills add navorina-labs/AgentsOS --skill context-os`; patterns from popular design system skills in the design system maturity guide.
 - UI journey review practice: show built flows as a canvas of real captures with an evidence index, using `OffloopHQ/ui-journey-review`.
+- UI research practice: study references before building, label how each finding is known, end with one recommendation. Based on `ui-research` from `emilkowalski/skills`.
 
 ### Notes
 

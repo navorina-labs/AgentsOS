@@ -5,7 +5,7 @@ Landing (`public/`), API and webhook — one Worker. Free tier is usually enough
 ## Already working
 
 - https://api.webmailagent.com — API + health
-- https://mailagent.alex-young33rd.workers.dev/ — landing + API
+- https://mailagent.<account>.workers.dev/ — landing + API
 
 After DNS migration:
 
@@ -28,7 +28,7 @@ After DNS migration:
 **Cloudflare** → **DNS** → **Records**, delete:
 
 - **A** `webmailagent.com` → `75.2.60.5` (Netlify)
-- **CNAME** `www` → `alex0nder-mailagent.netlify.app`
+- **CNAME** `www` → `<site>.netlify.app`
 
 Custom domain on Worker will create new records (wait 2–5 min).
 

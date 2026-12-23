@@ -85,5 +85,5 @@ During evaluation runs, two major issues were observed in the routed cores appro
 
 ## Cross-References
 
-- **Global Phase 2 Report:** [PHASE-2-RESULTS.md](file:///Users/alex0nder/Projects/AI-Context-OS/context-os/evaluations/PHASE-2-RESULTS.md)
-- **Methodology Reference:** [evaluation-framework.md](file:///Users/alex0nder/Projects/AI-Context-OS/research/evaluation-framework.md)
+- **Global Phase 2 Report:** [PHASE-2-RESULTS.md](../../../context-os/evaluations/PHASE-2-RESULTS.md)
+- **Methodology Reference:** [evaluation-framework.md](../../../research/evaluation-framework.md)

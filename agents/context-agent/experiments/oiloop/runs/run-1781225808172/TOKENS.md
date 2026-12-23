@@ -1,6 +1,6 @@
 # Token Spend — A / B / C
 
-- Run: `/Users/alex0nder/Projects/Oiloop/context-os/eval/results/run-1781225808172`
+- Run: `Oiloop/context-os/eval/results/run-1781225808172`
 - Model: **gpt-4o-mini**
 - Conditions: **A, B, C**
 

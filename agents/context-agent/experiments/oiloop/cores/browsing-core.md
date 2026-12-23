@@ -66,9 +66,9 @@ Enables checking open browser tabs, finding and closing duplicate tabs, and grou
 
 | Type | Reference | Description |
 |------|-----------|-------------|
-| File | [SafariReader.swift](file:///Users/alex0nder/Projects/Oiloop/Tools/SafariTools/SafariReader.swift) | Safari AppleScript wrapper |
-| File | [ChromeReader.swift](file:///Users/alex0nder/Projects/Oiloop/Tools/SafariTools/ChromeReader.swift) | Google Chrome AppleScript wrapper |
-| File | [SafariService.swift](file:///Users/alex0nder/Projects/Oiloop/Core/Orchestrator/SafariService.swift) | Browser action pipeline |
+| File | `Oiloop/Tools/SafariTools/SafariReader.swift` | Safari AppleScript wrapper |
+| File | `Oiloop/Tools/SafariTools/ChromeReader.swift` | Google Chrome AppleScript wrapper |
+| File | `Oiloop/Core/Orchestrator/SafariService.swift` | Browser action pipeline |
 
 ---
 

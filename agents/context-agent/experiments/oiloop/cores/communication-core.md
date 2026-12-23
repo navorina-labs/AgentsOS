@@ -70,10 +70,10 @@ Coordinating client interactions with communication channels, including Apple Ma
 
 | Type | Reference | Description |
 |------|-----------|-------------|
-| File | [MailService.swift](file:///Users/alex0nder/Projects/Oiloop/Core/Orchestrator/MailService.swift) | Apple Mail automation interface |
-| File | [CustomMailReader.swift](file:///Users/alex0nder/Projects/Oiloop/Tools/MailTools/CustomMailReader.swift) | Custom IMAP/SMTP implementation |
-| File | [MessagesService.swift](file:///Users/alex0nder/Projects/Oiloop/Core/Orchestrator/MessagesService.swift) | Apple Messages database bridge |
-| File | [RoutineConnectorService.swift](file:///Users/alex0nder/Projects/Oiloop/Core/Routine/RoutineConnectorService.swift) | Slack & Telegram connector logic |
+| File | `Oiloop/Core/Orchestrator/MailService.swift` | Apple Mail automation interface |
+| File | `Oiloop/Tools/MailTools/CustomMailReader.swift` | Custom IMAP/SMTP implementation |
+| File | `Oiloop/Core/Orchestrator/MessagesService.swift` | Apple Messages database bridge |
+| File | `Oiloop/Core/Routine/RoutineConnectorService.swift` | Slack & Telegram connector logic |
 
 ---
 

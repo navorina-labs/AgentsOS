@@ -71,10 +71,10 @@ Enables executing terminal shell commands, capturing screenshots, simulating key
 
 | Type | Reference | Description |
 |------|-----------|-------------|
-| File | [ShellExecutor.swift](file:///Users/alex0nder/Projects/Oiloop/Tools/ShellExecutor.swift) | Subprocess shell runner |
-| File | [KeyboardMouseExecutor.swift](file:///Users/alex0nder/Projects/Oiloop/Tools/KeyboardMouseExecutor.swift) | CoreGraphics input simulator |
-| File | [RemindersReader.swift](file:///Users/alex0nder/Projects/Oiloop/Tools/RemindersTools/RemindersReader.swift) | EventKit interface and date parser |
-| File | [GestureEngine.swift](file:///Users/alex0nder/Projects/Oiloop/Core/Spatial/GestureEngine.swift) | Camera hand pose classifier |
+| File | `Oiloop/Tools/ShellExecutor.swift` | Subprocess shell runner |
+| File | `Oiloop/Tools/KeyboardMouseExecutor.swift` | CoreGraphics input simulator |
+| File | `Oiloop/Tools/RemindersTools/RemindersReader.swift` | EventKit interface and date parser |
+| File | `Oiloop/Core/Spatial/GestureEngine.swift` | Camera hand pose classifier |
 
 ---
 

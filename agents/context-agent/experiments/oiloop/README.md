@@ -11,7 +11,7 @@ This experiment evaluates the **AI Context OS** domain-oriented context cores ap
 | Field | Value |
 |-------|-------|
 | Project | Oiloop |
-| Repository | `file:///Users/alex0nder/Projects/Oiloop` |
+| Repository | `Oiloop` |
 | Phase | 3 |
 | Status | measured |
 | Start date | 2026-06-12 |

@@ -1,6 +1,6 @@
 # Context OS Eval Summary
 
-- Results: `/Users/alex0nder/Projects/Oiloop/context-os/eval/results/run-1781225808172`
+- Results: `Oiloop/context-os/eval/results/run-1781225808172`
 - Paired questions: **20**
 - Conditions: **A, B, C**
 

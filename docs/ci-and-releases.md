@@ -7,7 +7,7 @@ AgentsOS keeps each agent independently testable and releasable from one monorep
 | Agent | Workflow | Trigger |
 | --- | --- | --- |
 | Mail Agent | `mail-context-router.yml` | Relevant Mail Agent context changes or manual |
-| Mail Agent | `mail-deploy-worker.yml` | Relevant Mail Agent changes on `main` or manual |
+| Mail Agent | `mail-deploy-worker.yml` | Manual only |
 | Mail Agent | `mail-plugin-scanner.yml` | Push and pull request |
 | Mail Agent | `mail-publish-packages.yml` | `mail-v*` tag or manual |
 | Mail Agent | `mail-qa-smoke.yml` | Relevant pull request or `qa/**` branch |
@@ -17,6 +17,10 @@ AgentsOS keeps each agent independently testable and releasable from one monorep
 | Context Agent | `context-publish.yml` | `cli-v*` tag or manual |
 
 The agent-local `.github/workflows` directories are retained as migration history and standalone-project references. Only the root workflows execute in AgentsOS.
+
+## Mail Agent production
+
+Production deploys from [navorina-labs/MailAgent](https://github.com/navorina-labs/MailAgent). The copy in this repository is an older snapshot, but its `wrangler.jsonc` has the same Worker name and account. Running `mail-deploy-worker.yml` here replaces production with that older code, so it has no push trigger. Sync this copy with MailAgent before running it.
 
 ## Repository secrets
 

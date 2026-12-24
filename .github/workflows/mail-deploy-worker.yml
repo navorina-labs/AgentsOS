@@ -1,24 +1,9 @@
 # Deploy Mail Agent Worker to Cloudflare (API; landing — Netlify)
 name: Mail Agent / Deploy Worker
 
+# Manual only. Production deploys from navorina-labs/MailAgent. This copy targets the same
+# Worker name and account, so a deploy from here would replace production with older code.
 on:
-  push:
-    branches: [main]
-    paths:
-      - "agents/mail-agent/src/**"
-      - "agents/mail-agent/public/**"
-      - "agents/mail-agent/migrations/**"
-      - "agents/mail-agent/wrangler.jsonc"
-      - "agents/mail-agent/package-lock.json"
-      - "agents/mail-agent/package.json"
-      - "agents/mail-agent/examples/playwright/**"
-      - "agents/mail-agent/scripts/contract-qa*.mjs"
-      - "agents/mail-agent/scripts/verify-agent-skill.mjs"
-      - "agents/mail-agent/scripts/sync-agent-skill.mjs"
-      - "agents/mail-agent/skills/**"
-      - "agents/mail-agent/.agents/**"
-      - "agents/mail-agent/scripts/test-prod.mjs"
-      - "agents/mail-agent/scripts/test-contract-all.mjs"
   workflow_dispatch:
 
 defaults:
@@ -27,7 +12,7 @@ defaults:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Playwright has no chromium build for 26.04 yet
     steps:
       - uses: actions/checkout@v6
 

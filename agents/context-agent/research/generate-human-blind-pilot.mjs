@@ -24,9 +24,8 @@ const DEFAULT_RUN = path.join(
   root,
   "experiments/oiloop/runs/run-1781660908"
 );
-const DEFAULT_QUESTIONS = path.join(
-  "/Users/alex0nder/Projects/Oiloop/context-os/eval/questions.json"
-);
+// Question bank lives in the private product repo; pass --questions or set OILOOP_QUESTIONS.
+const DEFAULT_QUESTIONS = process.env.OILOOP_QUESTIONS ?? "Oiloop/context-os/eval/questions.json";
 const OUT_DIR = path.join(root, "research/human-blind-pilot-oiloop");
 const KEY_PATH = path.join(root, "research/human-blind-pilot-oiloop-shuffle-key.json");
 const CSV_PATH = path.join(root, "research/human-blind-pilot-oiloop.csv");

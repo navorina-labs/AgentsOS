@@ -101,13 +101,13 @@ Audit trail (skipped paths logged)
 
 | Type | Reference | Description |
 |------|-----------|-------------|
-| File | [FilePreviewSheet.swift](file:///Users/alex0nder/Projects/Oiloop/App/FilePreviewSheet.swift) | Move preview UI (Apply / Cancel) |
-| File | [FileOrganizer.swift](file:///Users/alex0nder/Projects/Oiloop/Tools/FileTools/FileOrganizer.swift) | Main sorting logic + rule checks |
-| File | [WorkspaceAccess.swift](file:///Users/alex0nder/Projects/Oiloop/Tools/FileTools/WorkspaceAccess.swift) | macOS sandbox bookmark resolver |
-| File | [FileOrganizeService.swift](file:///Users/alex0nder/Projects/Oiloop/Core/Orchestrator/FileOrganizeService.swift) | In-memory plan tracker |
-| File | [UserRuleParser.swift](file:///Users/alex0nder/Projects/Oiloop/Core/Proactive/UserRuleParser.swift) | UserRuleParser + RuleEnforcer enum |
-| File | [ScheduledDigestBuilder.swift](file:///Users/alex0nder/Projects/Oiloop/Core/Routine/ScheduledDigestBuilder.swift) | dontTouch section in routine digest |
-| File | [FileModels.swift](file:///Users/alex0nder/Projects/Oiloop/Tools/FileTools/FileModels.swift) | FileToolError.accessDenied |
+| File | `Oiloop/App/FilePreviewSheet.swift` | Move preview UI (Apply / Cancel) |
+| File | `Oiloop/Tools/FileTools/FileOrganizer.swift` | Main sorting logic + rule checks |
+| File | `Oiloop/Tools/FileTools/WorkspaceAccess.swift` | macOS sandbox bookmark resolver |
+| File | `Oiloop/Core/Orchestrator/FileOrganizeService.swift` | In-memory plan tracker |
+| File | `Oiloop/Core/Proactive/UserRuleParser.swift` | UserRuleParser + RuleEnforcer enum |
+| File | `Oiloop/Core/Routine/ScheduledDigestBuilder.swift` | dontTouch section in routine digest |
+| File | `Oiloop/Tools/FileTools/FileModels.swift` | FileToolError.accessDenied |
 
 ---
 

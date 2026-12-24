@@ -70,9 +70,9 @@ Handles Oiloop's core assistant persona, user preferences, memory storage, datab
 
 | Type | Reference | Description |
 |------|-----------|-------------|
-| File | [MemoryStore.swift](file:///Users/alex0nder/Projects/Oiloop/Core/Memory/MemoryStore.swift) | Database layout and queries |
-| File | [PersonaSettings.swift](file:///Users/alex0nder/Projects/Oiloop/Core/Persona/PersonaSettings.swift) | User preferences schema |
-| File | [SystemPromptBuilder.swift](file:///Users/alex0nder/Projects/Oiloop/Core/Persona/SystemPromptBuilder.swift) | System instruction compiler |
+| File | `Oiloop/Core/Memory/MemoryStore.swift` | Database layout and queries |
+| File | `Oiloop/Core/Persona/PersonaSettings.swift` | User preferences schema |
+| File | `Oiloop/Core/Persona/SystemPromptBuilder.swift` | System instruction compiler |
 
 ---
 

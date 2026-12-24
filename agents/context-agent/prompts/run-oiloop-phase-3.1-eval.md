@@ -99,7 +99,7 @@ See `Oiloop/context-os/eval/RUN-PHASE-3.1-NEXT.md` for copy-paste commands.
 ### Run 3 — Production router (H₁h)
 
 ```bash
-cd /Users/alex0nder/Projects/Oiloop
+cd Oiloop
 node context-os/eval/run-eval.mjs \
   --condition b \
   --router keyword \

@@ -1,5 +1,5 @@
 {
-  "results_dir": "/Users/alex0nder/Projects/Oiloop/context-os/eval/results/run-1781222450776",
+  "results_dir": "Oiloop/context-os/eval/results/run-1781222450776",
   "model": "gpt-4o-mini",
   "paired_questions": 20,
   "conditions": [

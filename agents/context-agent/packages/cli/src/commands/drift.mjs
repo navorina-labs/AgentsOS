@@ -1,7 +1,7 @@
 /** Drift CI — detect stale cores when referenced source files change */
 import fs from "node:fs";
 import path from "node:path";
-import { execSync } from "node:child_process";
+import { execFileSync } from "node:child_process";
 import { runDriftCheck, formatDriftReport } from "@context-os/eval";
 import { loadManifest, parseGlobalFlags } from "../lib/paths.mjs";
 
@@ -83,7 +83,7 @@ async function driftCheck(projectRoot, restArgv) {
 
 function detectDefaultBase(projectRoot) {
   try {
-    execSync("git rev-parse --verify origin/main", { cwd: projectRoot, stdio: "ignore" });
+    execFileSync("git", ["rev-parse", "--verify", "origin/main"], { cwd: projectRoot, stdio: "ignore" });
     return "origin/main";
   } catch {
     return "main";

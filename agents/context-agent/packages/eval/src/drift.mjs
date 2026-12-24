@@ -1,7 +1,7 @@
 /** Drift detection — changed repo files vs core Sources / path references */
 import fs from "node:fs";
 import path from "node:path";
-import { execSync } from "node:child_process";
+import { execFileSync } from "node:child_process";
 
 const PATH_LIKE =
   /(?:^|[\s|`(])([\w@./-]+\.(?:ts|tsx|js|jsx|mjs|py|swift|md|json|sql|yaml|yml|toml|sh|rb|go|rs|html|css|scss|vue|svelte))(?:[`)\s,]|$)/gi;
@@ -116,8 +116,10 @@ export function loadCoreInventory(projectRoot, manifest) {
  * @param {string} [cwd]
  */
 export function gitChangedFiles(baseRef, headRef = "HEAD", cwd = process.cwd()) {
+  // Refs go to git as arguments, never through a shell; refuse option-like refs.
+  if (String(baseRef).startsWith("-") || String(headRef).startsWith("-")) return [];
   try {
-    const out = execSync(`git diff --name-only ${baseRef}...${headRef}`, {
+    const out = execFileSync("git", ["diff", "--name-only", `${baseRef}...${headRef}`, "--"], {
       cwd,
       encoding: "utf8",
       stdio: ["pipe", "pipe", "pipe"],
@@ -126,7 +128,7 @@ export function gitChangedFiles(baseRef, headRef = "HEAD", cwd = process.cwd()) 
     return out.split("\n").map((l) => l.trim()).filter(Boolean);
   } catch {
     try {
-      const out = execSync(`git diff --name-only ${baseRef} ${headRef}`, {
+      const out = execFileSync("git", ["diff", "--name-only", baseRef, headRef, "--"], {
         cwd,
         encoding: "utf8",
         stdio: ["pipe", "pipe", "pipe"],

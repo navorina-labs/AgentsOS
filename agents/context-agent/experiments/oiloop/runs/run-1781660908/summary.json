@@ -1,5 +1,5 @@
 {
-  "results_dir": "/Users/alex0nder/Projects/AI-Context-OS/experiments/oiloop/runs/run-1781660908",
+  "results_dir": "agents/context-agent/experiments/oiloop/runs/run-1781660908",
   "paired_questions": 20,
   "conditions": [
     "A",

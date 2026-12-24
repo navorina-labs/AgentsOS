@@ -1,6 +1,6 @@
 # Context OS Eval Summary
 
-- Results: `/Users/alex0nder/Projects/MailAgent/context-os/eval/results/run-1781319187610`
+- Results: `MailAgent/context-os/eval/results/run-1781319187610`
 - Paired questions: **45**
 - Conditions: **A, B, C**
 

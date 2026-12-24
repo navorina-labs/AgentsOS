@@ -1,6 +1,6 @@
 # Context OS Eval Summary
 
-- Results: `/Users/alex0nder/Projects/AI-Context-OS/experiments/oiloop/runs/run-1781660908`
+- Results: `agents/context-agent/experiments/oiloop/runs/run-1781660908`
 - Paired questions: **20**
 - Conditions: **A, B, C**
 

@@ -12,11 +12,12 @@ const CLIENT_SUFFIX =
 const PROJECT = "navorina";
 const PROFILE = join(homedir(), ".mailagent-gcp-oauth-profile");
 
+// Optional extra origin, e.g. the workers.dev URL of your own deploy.
+const EXTRA_ORIGIN = (process.env.MAILAGENT_WORKERS_URL ?? "").replace(/\/$/, "");
+
 const REDIRECTS = [
   "https://api.webmailagent.com/v1/workspace/gmail/callback",
   "https://api.webmailagent.com/v1/workspace/calendar/callback",
-  "https://mailagent.alex-young33rd.workers.dev/v1/workspace/gmail/callback",
-  "https://mailagent.alex-young33rd.workers.dev/v1/workspace/calendar/callback",
   "http://127.0.0.1:8787/v1/workspace/gmail/callback",
   "http://127.0.0.1:8787/v1/workspace/calendar/callback",
 ];
@@ -39,6 +40,12 @@ function apiBaseFromEnv() {
       }
     }
   }
+  if (EXTRA_ORIGIN.startsWith("http")) {
+    REDIRECTS.push(
+      `${EXTRA_ORIGIN}/v1/workspace/gmail/callback`,
+      `${EXTRA_ORIGIN}/v1/workspace/calendar/callback`
+    );
+  }
   return [...new Set(REDIRECTS)];
 }
 
@@ -50,7 +57,7 @@ mkdirSync(PROFILE, { recursive: true });
 console.log("Redirect URIs to ensure:");
 for (const u of redirects) console.log("  •", u);
 console.log(`\nChrome profile: ${PROFILE}`);
-console.log("Если попросит логин — войди как alex.young33rd@gmail.com\n");
+console.log("Если попросит логин, войди аккаунтом владельца проекта Google Cloud\n");
 
 const context = await chromium.launchPersistentContext(PROFILE, {
   channel: "chrome",

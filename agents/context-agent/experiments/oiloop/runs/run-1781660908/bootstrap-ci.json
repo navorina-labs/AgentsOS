@@ -1,5 +1,5 @@
 {
-  "paired_csv": "/Users/alex0nder/Projects/AI-Context-OS/experiments/oiloop/runs/run-1781660908/paired.csv",
+  "paired_csv": "agents/context-agent/experiments/oiloop/runs/run-1781660908/paired.csv",
   "generated_at": "2026-06-19T18:45:47.848Z",
   "b_vs_a": {
     "metric": "accuracy_delta_b_vs_a",

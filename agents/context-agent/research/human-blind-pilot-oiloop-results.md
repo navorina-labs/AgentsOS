@@ -1,7 +1,7 @@
 # Human Blind Pilot Results — Oiloop
 
 **Generated:** 2026-06-18T08:18:17.406Z
-**Source run:** /Users/alex0nder/Projects/AI-Context-OS/experiments/oiloop/runs/run-1781660908  
+**Source run:** agents/context-agent/experiments/oiloop/runs/run-1781660908  
 **Rated:** 10/10 · **Pending:** 0
 
 ## Summary

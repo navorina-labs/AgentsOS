@@ -6,17 +6,16 @@ empty states and retries, plus a short evidence index that says what was and
 was not verified. It replaces static flow boards (Miro style boards, design
 files) as the review step after UI work.
 
-Tool: [OffloopHQ/ui-journey-review](https://github.com/OffloopHQ/ui-journey-review)
-(MIT, Python 3.10+, no dependencies, works offline in any repository). Install
-it as an agent skill:
+Requires the `ui-journey-review` agent skill (Python 3.10+, no other
+dependencies, runs offline in any repository):
 
 ```bash
 npx skills add OffloopHQ/ui-journey-review --skill ui-journey-review
 ```
 
-This page is our practice around the tool: when to use it, what counts as
-evidence, and how the result connects to Context OS cores. For the file format
-and commands, read the skill's own `references/` after install.
+This page sets the practice: when to build a review, what counts as evidence,
+and how the result feeds Context OS cores. File formats and commands are in
+the skill's `references/` after install.
 
 ---
 

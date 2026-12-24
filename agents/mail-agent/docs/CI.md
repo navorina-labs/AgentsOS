@@ -4,8 +4,7 @@
 
 Workflow: [`.github/workflows/deploy-worker.yml`](../.github/workflows/deploy-worker.yml)
 
-Trigger: push to `main` (`src/`, `public/`, `wrangler.jsonc`, `package-lock.json`) or **Run workflow**.  
-Changes only in `package.json` / `scripts/` / `docs/` **do not** deploy the Worker.
+In AgentsOS the root workflow `mail-deploy-worker.yml` runs only by hand. Production deploys from [navorina-labs/MailAgent](https://github.com/navorina-labs/MailAgent), and a deploy from this older copy would replace it. See [CI and releases](../../../docs/ci-and-releases.md).
 
 ### Secrets (Settings → Secrets and variables → Actions)
 
@@ -24,7 +23,7 @@ Changes only in `package.json` / `scripts/` / `docs/` **do not** deploy the Work
 npx wrangler login          # local
 npm run deploy
 
-# CI — push to main only (with secrets)
+# CI — Run workflow by hand, only after syncing with MailAgent
 ```
 
 After deploy, CI runs **`npm run test:prod:gate`** (smoke only — ~15 API calls, minimal KV).
